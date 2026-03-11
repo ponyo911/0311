@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plate & Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/common.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="inner header-inner">
+            <a href="./index.html" class="logo">PLATE &amp; HOME</a>
+
+            <nav class="nav" id="nav">
+                <ul id="navMenu"></ul>
+            </nav>
+
+            <div class="header-right">
+                <div class="header-links">
+                    <button type="button" class="header-link-btn">장바구니</button>
+                    <span class="header-divider">|</span>
+                    <button type="button" class="header-link-btn">로그인/회원가입</button>
+                    <span class="header-divider">|</span>
+                </div>
+
+                <button class="menu-toggle-btn" id="mobileMenuBtn" aria-label="메뉴">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="app">
+        <section class="hero" id="heroSection">
+            <div class="hero-slides" id="heroSlides"></div>
+            <button class="hero-arrow hero-arrow-left" id="heroPrev" aria-label="이전">‹</button>
+            <button class="hero-arrow hero-arrow-right" id="heroNext" aria-label="다음">›</button>
+            <div class="hero-dots" id="heroDots"></div>
+        </section>
+
+        <section class="section" id="featuredSection">
+            <div class="inner">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Best Items</h2>
+                </div>
+                <div class="product-grid cols-4" id="featuredGrid"></div>
+                <div class="center-btn-wrap">
+                    <button class="pill-btn" type="button">MORE</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light" id="newSection">
+            <div class="inner">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">New</h2>
+                </div>
+                <div class="product-grid cols-5" id="newGrid"></div>
+            </div>
+        </section>
+
+        <section class="wide-banner" id="wideBannerOne"></section>
+
+        <section class="section" id="collectionSection">
+            <div class="inner">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Collection</h2>
+                </div>
+                <div class="product-grid cols-4" id="collectionGrid"></div>
+            </div>
+        </section>
+
+        <section class="wide-banner" id="wideBannerTwo"></section>
+
+        <section class="section" id="mugSection">
+            <div class="inner">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Mug</h2>
+                </div>
+                <div class="product-grid cols-4" id="mugGrid"></div>
+            </div>
+        </section>
+
+        <section class="wide-banner" id="wideBannerThree"></section>
+
+        <section class="section" id="plateSection">
+            <div class="inner">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Plate</h2>
+                </div>
+                <div class="product-grid cols-4" id="plateGrid"></div>
+            </div>
+        </section>
+
+        <section class="wide-banner" id="wideBannerFour"></section>
+
+        <section class="section" id="tablewareSection">
+            <div class="inner">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Tableware</h2>
+                </div>
+                <div class="product-grid cols-4" id="tablewareGrid"></div>
+            </div>
+        </section>
+
+        <section class="brand-banner" id="brandBanner"></section>
+    </main>
+
+    <footer class="footer" id="footer"></footer>
+
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
